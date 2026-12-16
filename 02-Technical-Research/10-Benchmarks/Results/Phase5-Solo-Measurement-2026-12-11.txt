@@ -1,0 +1,37 @@
+BIP Q-Day · Solo-Bruttomessung · direkt aus Coinbase finanzierter Output
+Separate Messfixture: echtes Setup-Outpoint und BIP-340-Referenzsignaturen, N=1.
+Setup-Coinbase bei Höhe 899900, synthetischer Block mit 1 Eintrag.
+A/B bei 900010/900011, je 27 Modell-Einträge mit fünf txid-Geschwistern.
+Die drei Coinbases enthalten ihren Witness mit 32-B-Reserved-Value sowie
+den aus dem jeweiligen synthetischen wtxid-Baum berechneten BIP-141-Ausgang.
+C wird gegen die mitgelieferte UTXO-/Headersicht am Eltern-Tip 900025 geprüft.
+Zielskripte von C sind Größenfixtures, ihre spätere Ausgebbarkeit bleibt offen.
+Kein Core-/PoW-Blocktest. Öffentliche Testschlüssel, keine produktiven Mittel.
+Die normale payment_fixture hat eine unsigned Setup-Eingabe. Diese Messung
+verwendet ein eigenes, neu gebundenes Coinbase-Setup ohne Funding-Signatur.
+Volle Bytekosten jeder Setup-/Anker-Coinbase, keine Batchumlage.
+W	Modus	Position	Basis-B	Roh-B	WU	vB
+1	0x51	Setup	145	181	616	154
+1	0x51	A	192	228	804	201
+1	0x51	B	192	228	804	201
+1	0x51	C	137	1181	1592	398
+1	0x51	A+B+C	521	1637	3200	800
+1	0x51	Setup+A+B+C	666	1818	3816	954
+1	0x52	Setup	145	181	616	154
+1	0x52	A	192	228	804	201
+1	0x52	B	192	228	804	201
+1	0x52	C	137	1117	1528	382
+1	0x52	A+B+C	521	1573	3136	784
+1	0x52	Setup+A+B+C	666	1754	3752	938
+1024	0x51	Setup	145	181	616	154
+1024	0x51	A	192	228	804	201
+1024	0x51	B	192	228	804	201
+1024	0x51	C	137	1501	1912	478
+1024	0x51	A+B+C	521	1957	3520	880
+1024	0x51	Setup+A+B+C	666	2138	4136	1034
+1024	0x52	Setup	145	181	616	154
+1024	0x52	A	192	228	804	201
+1024	0x52	B	192	228	804	201
+1024	0x52	C	137	1437	1848	462
+1024	0x52	A+B+C	521	1893	3456	864
+1024	0x52	Setup+A+B+C	666	2074	4072	1018

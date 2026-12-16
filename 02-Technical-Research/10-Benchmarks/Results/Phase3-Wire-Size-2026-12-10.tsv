@@ -1,0 +1,29 @@
+scenario	stripped_B	raw_B	WU	vB	per_user_vB
+setup_ml_dsa	4394	8135	21317	5330	53.30
+A+B	384	456	1608	402	4.02
+archive_100_C_total	13700	46004	87104	21776	217.76
+archive_100_lifecycle_per_user	184.78	545.95	1100.29	275.08	
+archive_50_adjacent_C_total	6850	24138	44688	11172	223.44
+archive_50_adjacent_lifecycle_per_user	184.78	568.67	1123.01	280.76	
+archive_50_alternate_C_total	6850	28554	49104	12276	245.52
+archive_50_alternate_lifecycle_per_user	184.78	656.99	1211.33	302.84	
+archive_single_C_total	137	2621	3032	758	758.00
+archive_single_lifecycle_per_user	184.78	2706.91	3261.25	815.32	
+direct_100_C_total	13700	44852	85952	21488	214.88
+direct_100_lifecycle_per_user	184.78	534.43	1088.77	272.20	
+archive_new_single_C_total	137	1949	2360	590	590.00
+archive_new_single_lifecycle_per_user	658.00	6283.00	8257.00	2065.00	
+archive_100_funding_100_C_total	13700	46004	87104	21776	217.76
+archive_100_funding_100_lifecycle_per_user	225.37	4288.15	4964.26	1241.07	
+archive_prebreak_schnorr_C_total	13700	46004	87104	21776	217.76
+archive_prebreak_schnorr_lifecycle_per_user	184.78	509.22	1063.56	265.89	
+archive_coinbase_setup_C_total	13700	46004	87104	21776	217.76
+archive_coinbase_setup_lifecycle_per_user	184.86	508.98	1063.56	265.89	
+archive_prior_qday_funding_C_total	13700	46004	87104	21776	217.76
+archive_prior_qday_funding_lifecycle_per_user	188.62	537.94	1103.80	275.95	
+archive_larger_coinbase_C_total	13700	46168	87268	21817	218.17
+archive_larger_coinbase_lifecycle_per_user	185.78	548.59	1105.93	276.49	
+archive_retried_anchor_pair_C_total	13700	46004	87104	21776	217.76
+archive_retried_anchor_pair_lifecycle_per_user	188.62	550.51	1116.37	279.10	
+atomic_archive	17386	59345	111503	27878	278.78
+atomic_direct	17386	58295	110453	27616	276.16

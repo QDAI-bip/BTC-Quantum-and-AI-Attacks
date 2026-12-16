@@ -1,0 +1,13 @@
+Relativer Kalender: identischer Slot (0, 0) bei versetzten Fenstern.
+Erste Öffnung ab Spitze 13055 und spätere Anmeldung noch ab 13056
+Fester Kalender: alle 65.536 Indizes und Ablauf geprüft.
+Z SLH-256s C (153, 29962, 30115, 30574, 7644) Ankeranteil 44 gesamt 7688 vB
+H5 Reserve Z C (153, 30002, 30155, 30614, 7654) Ankeranteil 44 gesamt 7698 vB
+H5 Reserve Z-V C (153, 721, 874, 1333, 334) Ankeranteil 44 gesamt 378 vB
+H5 Reserve Z-V d=10 C (153, 1121, 1274, 1733, 434) Ankeranteil 44 gesamt 478 vB
+H5 fester Start C (153, 390, 543, 1002, 251) Ankeranteil 44 gesamt 295 vB
+H5 fester Start d=2 Vollgruppe C (153, 470, 623, 1082, 271) Ankeranteil 11 gesamt 282 vB
+H5 fester Start Reserve D C (153, 30003, 30156, 30615, 7654) Ankeranteil 0 gesamt 7654 vB
+H5 fester Start Reserve Z C (153, 30006, 30159, 30618, 7655) Ankeranteil 44 gesamt 7699 vB
+H5 fester Start Reserve Z-V C (153, 725, 878, 1337, 335) Ankeranteil 44 gesamt 379 vB
+Alle Zusatztests bestanden.

@@ -1,0 +1,22 @@
+test_other_policy_window_and_value (__main__.FollowupTests) ... ok
+test_receive_and_spend_both_outpoints (__main__.FollowupTests) ... ok
+test_restore_authorized_change_without_wallet_object (__main__.FollowupTests) ... ok
+test_wrong_outpoint_even_with_identical_prevout_properties (__main__.FollowupTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.316s
+
+OK
+Synthetische Folgezahlung · N=1, W=4, je Ankerblock 27 Einträge
+Position	Basis-B	Roh-B	WU	vB
+Setup-Coinbase	145	181	616	154
+Quelle C	137	1181	1592	398
+Quelle A+B	384	456	1608	402
+Empfänger C	137	1181	1592	398
+Empfänger A+B	384	456	1608	402
+Rückgeld C	137	1181	1592	398
+Rückgeld A+B	384	456	1608	402
+Zusammen · eine Einrichtung, sechs Anker, drei Zahlungen	1708	5092	10216	2554
+Echte BIP-340-Prüfungen mit öffentlichen Testschlüsseln. Die Eltern-UTXOs und
+aktive Header/nTx sind synthetisch. Geprüft ist der Restore einer bereits
+autorisierten Zahlung. Seed-Restore und eine weitere Ausgabe der vier End-UTXOs sind offen.

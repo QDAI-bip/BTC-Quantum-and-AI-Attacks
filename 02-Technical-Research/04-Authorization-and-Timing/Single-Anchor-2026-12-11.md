@@ -1,0 +1,27 @@
+# A + C · Vier Möglichkeiten, verspätete Freigaben auszuschließen
+
+U bezeichnet den geschützten Output, P seinen klassischen Public Key und D den aus dem tatsächlichen Spend und allen Prevouts rekonstruierten Zahlungsdigest. A erscheint nach der Wahl der Zahlung. C öffnet den Nachweis und zahlt. Die gewöhnliche Funding-Transaktion ist in beiden Varianten ohnehin nötig.
+
+## Ein einzelner Commit mit Mindestalter
+
+Bei einem zufälligen privaten s und dem Record H(s,D) verhindert die Bestätigung von A, dass jemand *diesen Record* nachträglich ändert. Eine Regel „es gibt irgendeinen genügend alten passenden Record“ erlaubt nach Veröffentlichung von s aber neue Records für D′. Verzögert sich C ausreichend, kann auch der neue Record reifen. Das Gegenbeispiel benötigt keinen Reorg. Der bekannte feste Endblock im [Phase-2-Zeitvergleich](../../03-Development-History/03-AC-Model/Prior-Authorization-2026-12-11.md) beseitigt das Nachreifen, beschränkt jedoch den spätesten Zeitpunkt der ersten Zahlungswahl.
+
+## Einfachster positiver Vergleich · ein zunächst verborgener Registrierungsbezeichner
+
+Die Registrierung kann sich **mit der ersten bestätigten Veröffentlichung eines vorher geheimen Bezeichners selbst schließen**. Der Zeitpunkt hängt dann von Alices erster Registrierung ab und kann beliebig weit nach der Einrichtung liegen. Für die strengste einfache Form zählt der gesamte erste Block mit diesem Bezeichner. Eine feste Serie von Kalenderfenstern entfällt.
+
+Aus einem einzigen zufälligen 32-Byte-Geheimnis s gewinnt Alice einen Bezeichner t. Der Funding-Output bindet P und t unter einem weiteren Hash. Alice hält t bis zur Bekanntgabe von A zurück. Eve soll aus dem Output weder t bestimmen noch andere zu ihm passende Berechtigungen finden können. Die Veröffentlichung von t in A gibt s weiterhin nicht preis. Ein getrennter geheimer Ursprung für beide Werte ist entbehrlich.
+
+Beim Spend weist Alice einen zu ihrer Zahlung passenden Record **im ersten Block mit einem strukturell gültigen Record für t** nach. Alle Records mit demselben t in diesem Block sind gleichberechtigt. Innerhalb des Blocks darf die Reihenfolge fremder Einträge keine Priorität haben. Später eingereichte Records sind endgültig zu spät, solange der erste Block im stabilen Präfix liegt. Ohne diese Ausschlussregel würde derselbe Hash nach Offenlegung alternative Zahlungen zulassen.
+
+**Entscheidende Grenze.** Wenn Eve nach Sichtbarkeit von t, aber vor Bestätigung des legitimen A einen eigenen Record allein in einem früheren Block unterbringt, kann sie die Registrierung leer für Alice schließen. Sie kann vor Offenlegung von s normalerweise keinen nutzbaren fremden Zahlungsrecord erzeugen. Das schützt vor Umleitung und lässt trotzdem **dauerhafte Fremdsperrung** zu. Alice darf bei einer solchen Sperrung s nicht veröffentlichen. Auch ehrliche normale Blockaufnahme des echten A einige Blöcke später heilt die Sperre nicht. Ein endliches Kulanzintervall verbessert die Aufnahmechance, lässt aber Sperrung bei entsprechend langer Verzögerung zu. Die Ein-Block-Regel ist ein bedingt sicherer Minimalvergleich, keine belastbare Wahl für zensurresistente Eigentümerverfügbarkeit.
+
+## Robustere Auswahl · die erste nachträglich als echt prüfbare Freigabe
+
+Ein einziger Record kann die **ganze Information für seine spätere Echtheitsprüfung** tragen. A veröffentlicht den UTXO-Bezug, den Zahlungsdigest und einen mit s erzeugten Hash-Authentikator. Alice hält s geheim. Nach dem Reveal prüft der Node auch die älteren Einträge mit s und gibt dem ersten tatsächlich passenden Eintrag Vorrang. Ein früheres ungültiges Datenstück kann den Platz nicht besetzen. Ein kopierter authentischer Eintrag hat denselben Zahlungsdigest. Alice muss nur einen echten Record rechtzeitig bestätigen lassen, nicht das Rennen gegen öffentliche Fülleinträge gewinnen. Dies ist die hier bevorzugte **theoretische** Familie für freie Wahl ohne feste Frist und ohne triviale Fremdsperrung. Das genaue Prädikat und sein Aufwand folgen in der [Sicherheitsprüfung](First-Authorization-2026-12-11.md).
+
+Anders als beim bloßen Record H(s,D) muss jeder historische Kandidat seinen eigenen D-Wert im Record mitführen. Ein Node mit s kann dann frühere Records auch für ihm sonst unbekannte Zahlungsabsichten klassifizieren. Allein den zuerst zu C mitgelieferten Treffer zu prüfen würde die Prioritätsregel aufgeben. Die später bekannt werdende symmetrische Berechtigung und die bestätigte Priorität erfüllen gemeinsam die Autorisierungsfunktion.
+
+## Vorhandenen Doppelspendschutz als Einmalregister verwenden
+
+Bei der regulären Einrichtung könnte ein separater Einmal-Outpoint fest an U gebunden werden, etwa als Geschwisteroutput derselben Funding-Transaktion. Genau eine bestätigte Ausgabe dieses Outpoints kann auf einem Zweig den Record für C tragen. Das erspart die Suche nach der ersten unter vielen Meldungen. Wird der Registrierungs-Outpoint unter einer gewöhnlichen, im Modell fälschbaren Signatur oder per frei kopierbarer Freigabe ausgegeben, kann Eve ihn mit einem falschen Record verbrauchen und U dauerhaft blockieren. Legt der Slot beim Spend dasselbe letzte Geheimnis offen, kann Eve bereits vor Bestätigung eine eigene vollständige Zahlungsfreigabe bilden. Ein anderer, vorab versteckter Bindungswert darf erst nach stabiler Aufnahme offengelegt werden. Eine bloße zusätzliche Signatur aus der gebrochenen Familie repariert den Slot nicht. Der ökonomische und technische Mehraufwand des zusätzlichen Outputs ist nur bei einem bewusst akzeptierten Sperrmodell gerechtfertigt.

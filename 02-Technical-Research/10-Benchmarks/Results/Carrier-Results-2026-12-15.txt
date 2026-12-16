@@ -1,0 +1,14 @@
+V(1..64) und M(2..64), 4159 gültige Plätze, Längengrenzen, Mutation, Konflikte und Kopien geprüft.
+Minimum über n=1..64 (M ab 2), Tiefe 1 V (Gesamt, n, C) (272.296875, 64, 200)
+Minimum über n=1..64 (M ab 2), Tiefe 1 M (Gesamt, n, C) (267.0, 4, 221)
+Minimum über n=1..64 (M ab 2), Tiefe 3 V (Gesamt, n, C) (293.296875, 64, 221)
+Minimum über n=1..64 (M ab 2), Tiefe 3 M (Gesamt, n, C) (287.0, 4, 241)
+Minimum über n=1..64 (M ab 2), Tiefe 10 V (Gesamt, n, C) (363.296875, 64, 291)
+Minimum über n=1..64 (M ab 2), Tiefe 10 M (Gesamt, n, C) (357.0, 4, 311)
+Kurzes Präfix 000. Alle 897 Pfade geprüft, U 67bcb6110411b6551349698e520c8d8bf0933f15f6f175500be914a3b93b5e3f4adbc90c70d5fbf3
+Frühe C in B, WU, vB (422, 881, 221) Laufzeit 104.66621035820215 Modelljahre
+Zeitpfad Blockobergrenzen für C mit zwei Outputs, (Tiefe, T, C je Block, Schritte)
+10 2048 3445 7055360
+3 2048 4540 9297920
+1 4096 5006 20504576
+Alle ausgeführten Modellprüfungen erfolgreich.

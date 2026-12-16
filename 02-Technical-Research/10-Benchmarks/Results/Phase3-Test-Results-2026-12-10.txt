@@ -1,0 +1,13 @@
+test_all_subsets_and_individual_paths (test_phase3.ProofTests) ... ok
+test_full_size_and_sparse_profiles (test_phase3.ProofTests) ... ok
+test_independence_and_height_boundaries (test_phase3.ProofTests) ... ok
+test_negative_invariants (test_phase3.ProofTests) ... ok
+test_public_backup_round_trip_after_discarding_group_data (test_phase3.ProofTests) ... ok
+test_extrema_against_exhaustive_enumeration (test_phase3.WireTests) ... ok
+test_independent_decoder_and_boundaries (test_phase3.WireTests) ... ok
+test_known_sizes_and_stable_txid (test_phase3.WireTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.417s
+
+OK

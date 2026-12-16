@@ -1,0 +1,8 @@
+test_binding_and_range (test_phase5_bip340.SchnorrVectors) ... ok
+test_published_negative_vector_six (test_phase5_bip340.SchnorrVectors) ... ok
+test_published_vector_zero (test_phase5_bip340.SchnorrVectors) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.127s
+
+OK

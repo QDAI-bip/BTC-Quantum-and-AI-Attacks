@@ -1,0 +1,8 @@
+test_position_one_supported_by_two_member_setup (test_phase5_rueckgeld.ChangePositionTests) ... ok
+test_recipients_are_sizing_fixtures_and_single_window_is_exhausted (test_phase5_rueckgeld.ChangePositionTests) ... ok
+test_solo_index_guard_precedes_proof (test_phase5_rueckgeld.ChangePositionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.161s
+
+OK

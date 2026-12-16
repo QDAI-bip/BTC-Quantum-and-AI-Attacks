@@ -1,0 +1,53 @@
+Slots geprüft 2095104 Blockhöhen 6285312 Modelljahre 119.50171 Rest nach 2^18 Perioden 104.5494
+Vollbaum erzeugt, lokale Sekunden 1.463
+D d00695c299088317750a022e693b3040fab15fc996d57ee9d448ac57eb12b7e82061f4a9f79fb673 
+U a56b765630cec46edf7f050373f0f3241f9b26e334b00bdc4848b6b0f7ae4c8ffe2fddf0e8122454
+Alle 1024 Pfade, beide Zweige und Grenzfälle geprüft.
+A 663116a810aa5a64392267d14b4a1244986749e7e9d2545afbe85812019335cf35749c13ec7c6016 
+Scan a8cff75d985c34558eb9be599644cdec328e761de0b24064cf6e2597326dc389
+Digeständerungen, Konflikte je Programm statt je Outpoint, unvollständige Geräteansichten geprüft.
+C-Profil                           Byte      WU      vB
+Merkle 21 plus Reserve              1182    1641     411
+Segmente 10 plus Reserve             742    1201     301
+Integriert 10                        702    1161     291
+Integriert 9                         662    1121     281
+Reserve bisher                     30156   30615    7654
+Reserve neu                        30516   30975    7744
+Reserve Tiefe 3                    30236   30695    7674
+Reserve SHRINCS lang                6485    6944    1736
+SHRINCS d21 direkt                  1174    1633     409
+Marker/Push/Output | A mit 34B-Skript | A mit 42B-Skript | Gesamt marginal / A34 / A42
+0 44 55 (217, 664, 166) (225, 696, 174) 346 457 465
+16 60 71 (233, 728, 182) (241, 760, 190) 362 473 481
+31 75 86 (248, 788, 197) (256, 820, 205) 377 488 496
+32 76 88 (250, 796, 199) (258, 828, 207) 379 490 498
+40 84 96 (258, 828, 207) (266, 860, 215) 387 498 506
+Komplett A42+C 960 1989 498
+Finanzierung mit OP_RETURN und 42-B-Wechselgeld, vB
+P2TR 207 plus C 498
+Direkt SHRINCS min 365 plus C 656
+Direkt SQIsign V 360 plus C 651
+SLH-Reserve QD3 7781 plus C 8072
+Max. Einträge je Block 11363 je Periode 34089 Puffer 6 Blöcke 4908816
+Obergrenze Zeitpfad, 1 Output 4179 C mit zwei Outputs 3445
+T    Segmente nötig   Tiefe   C vB mit Reserveblatt
+1 1753200 21 401
+256 6849 13 321
+512 3425 12 311
+1024 1713 11 301
+2048 857 10 291
+4096 429 9 281
+8192 215 8 271
+Kürzerer Pfad bis Zeitindex 339967
+857 Segmente, Modelljahre 100.11043
+896 Segmente, Modelljahre 104.66621
+960 Segmente, Modelljahre 112.14237
+1023 Segmente, Modelljahre 119.50171
+Keygen Hashaufrufe inkl. D und U 2098176
+BIP340 Standardträger, 1 In, 2 x 34B-Skript und OP (293, 968, 242)
+A jeweils mit einem geschützten Rückgeld, mehrere unterschiedliche Programme
+SHRINCS d1 Fix 277 n 3 je Zahlung 471.3333333333333 A (1065, 2163, 541)
+SLH-Reserve Fix 7693 n 64 je Zahlung 499.203125 A (36097, 53299, 13325)
+Vergleich d7 und externe Direktfinanzierung SQ-I ohne Rückgeld (525, 942, 236) (582, 1041, 261)
+Sicht je Programm, Beweisgrößen und Kosten geprüft.
+Alle Modellprüfungen erfolgreich.

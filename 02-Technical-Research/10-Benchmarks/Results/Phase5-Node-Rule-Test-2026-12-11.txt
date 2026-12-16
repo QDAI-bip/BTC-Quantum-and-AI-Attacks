@@ -1,0 +1,12 @@
+test_followups_from_public_utxos_including_output_one (test_phase5_noderegel.PublicNodeTests) ... ok
+test_missing_and_contradictory_history (test_phase5_noderegel.PublicNodeTests) ... ok
+test_modified_public_rho_under_correct_rules (test_phase5_noderegel.PublicNodeTests) ... ok
+test_rule_window_bounds (test_phase5_noderegel.PublicNodeTests) ... ok
+test_valid_legacy_witness_and_unknown_mode_rejected (test_phase5_noderegel.PublicNodeTests) ... ok
+test_wrong_chain_id (test_phase5_noderegel.PublicNodeTests) ... ok
+test_wrong_rule_window_count_even_at_same_proof_depth (test_phase5_noderegel.PublicNodeTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.346s
+
+OK

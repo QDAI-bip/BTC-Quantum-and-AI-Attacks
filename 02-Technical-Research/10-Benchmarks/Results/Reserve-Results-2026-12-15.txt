@@ -1,0 +1,10 @@
+BIP-340-Testvektor 0 stimmt überein.
+C: 3 gültige Höhen, Ablauf, Witness- und OP_RETURN-Änderungen geprüft.
+Alternative Zahlung mit gültiger neuer BIP-340-Signatur ohne zugehörigen Anker abgelehnt.
+Zweiter Test-U, Programm 41e2aa419c87aeb35a8dfe7033a9981865f8e86fc0b386a1e209b3886a72653880727dcdbdb573e7
+Öffentlicher SLH-Schlüssel 404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f27ea444dbc8ca9c169fd484b9e977eb77a4f233550757e025cf180ede7e8839f
+Testhöhe 7858476 Kalender abgelaufen. Öffentliche Backupdaten 404 B.
+SLH-DSA-SHAKE-256s aus Testseed erneut erzeugt, öffentliche Prüfung bestanden.
+Geänderte Outputreihenfolge und geänderte SLH-Signatur abgelehnt.
+Signaturlängen 64 29792 Reserve-Tx in Byte, WU, vB (30516, 30975, 7744)
+SHA256 der synthetischen Testserialisierung b2bc7cc094821f51e3e406d591f7ff7d567b23c985d1b97e4bbc1b16355e0a6c

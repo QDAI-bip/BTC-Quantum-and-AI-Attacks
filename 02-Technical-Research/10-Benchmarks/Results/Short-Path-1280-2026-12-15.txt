@@ -1,0 +1,5 @@
+Kurzes Präfix 000. Alle 897 Pfade geprüft, U bca2ed32b7d108f54bda9a63618cea00cfa768b99ba0ac2361985bfc89f0624955fe405a54779b9c
+Frühe C in B, WU, vB (422, 881, 221) Laufzeit 104.62240474560804 Modelljahre
+Erstes Segment 1280 Schritte. Mindestbasis 60 B, 509 WU statt 789.
+Schritte pro WU am kleinsten Inputprofil 2.5147347740667976 2.5956907477820024
+Obergrenze Schritte (2 Ziele) früh 5811200

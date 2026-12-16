@@ -1,0 +1,45 @@
+Anzahl | Liste: Output, C, Anteil, Gesamt | Wurzel + Marker: Output, C, Anteil, Gesamt
+10 1 (88, 291, 88.0, 379.0) (88, 291, 88.0, 379.0)
+10 2 (160, 291, 80.0, 371.0) (120, 301, 60.0, 361.0)
+10 3 (232, 291, 77.33333333333333, 368.3333333333333) (152, 311, 50.666666666666664, 361.6666666666667)
+10 4 (307, 291, 76.75, 367.75) (184, 311, 46.0, 357.0)
+10 8 (595, 291, 74.375, 365.375) (315, 321, 39.375, 360.375)
+10 16 (1171, 291, 73.1875, 364.1875) (571, 331, 35.6875, 366.6875)
+10 64 (4627, 291, 72.296875, 363.296875) (2107, 351, 32.921875, 383.921875)
+1 1 (88, 200, 88.0, 288.0) (88, 200, 88.0, 288.0)
+1 2 (160, 200, 80.0, 280.0) (120, 210, 60.0, 270.0)
+1 3 (232, 200, 77.33333333333333, 277.3333333333333) (152, 221, 50.666666666666664, 271.6666666666667)
+1 4 (307, 200, 76.75, 276.75) (184, 221, 46.0, 267.0)
+1 8 (595, 200, 74.375, 274.375) (315, 231, 39.375, 270.375)
+1 16 (1171, 200, 73.1875, 273.1875) (571, 241, 35.6875, 276.6875)
+1 64 (4627, 200, 72.296875, 272.296875) (2107, 261, 32.921875, 293.921875)
+OTS Diensttiefe, Adapter, C mit spätem und frühem Pfad:
+0 46 302 212
+4 175 335 245
+10 368 383 293
+16 560 431 341
+20 689 463 373
+24 817 495 405
+25 850 503 413
+Eigene A mit 42B-Rückgeld plus C früh/spät 407 498
+Je zehn Kalendergeschwister vollständig im Datenträger 491 190
+Verlagerung 0 C 291 Gesamt 379
+Verlagerung 1 C 281 Gesamt 409
+Verlagerung 2 C 271 Gesamt 439
+Verlagerung 3 C 261 Gesamt 469
+Verlagerung 4 C 251 Gesamt 499
+Verlagerung 5 C 241 Gesamt 532
+Verlagerung 6 C 231 Gesamt 562
+Verlagerung 7 C 221 Gesamt 592
+Verlagerung 8 C 210 Gesamt 621
+Verlagerung 9 C 200 Gesamt 651
+Verlagerung 10 C 190 Gesamt 681
+Vierergruppe, Position, verändertes Blatt, Pfad, Wurzel und zwei Treffer geprüft.
+Profil mit frühem Kurzpfad, 512 x 4096, alle rechten Pfade und Übergänge. bc3a6a46eb232ee016a8556fa22899faba0b9787c234d9fa4deeeae66b2e5196466acdbd49fde233
+Vektor D.5 957289 1877 82 Operationen
+Anker 878ee9c822747574b60f547a26d7e68f6fe1eb095a7776dbb3ffa53eb6ef8ee0 
+Header-Merkle-Root 81383c9ce0d3174bcc6c352a0a821f9e5151e0bc608322ace6aeecccff3c43ef
+Teilpfad [(1, '0xf0', 16), (3, '0xf0', 32), (5, '0xf0', 32), (7, '0xf0', 8), (9, '0xf0', 16), (11, '0xf0', 32), (13, '0xf0', 32), (15, '0xf0', 32), (17, '0xf1', 4), (18, '0xf0', 8), (20, '0xf0', 32), (22, '0xf0', 32), (24, '0xf1', 32), (26, '0xf0', 32), (28, '0xf1', 32), (30, '0xf1', 32), (32, '0xf0', 32), (34, '0xf1', 32), (36, '0xf0', 32), (38, '0xf0', 32)]
+Teilbeweis bis OP_RETURN nachgerechnet, Länge 537
+C Beispiel spät / früh 425 335
+Alle ausgeführten Modellprüfungen erfolgreich.

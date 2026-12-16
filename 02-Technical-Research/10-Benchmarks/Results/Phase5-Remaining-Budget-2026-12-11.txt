@@ -1,0 +1,13 @@
+Analytische Restbudgets für höchstens 299 vB, unabhängige Einzelausgabe.
+Setup voll verrechnet. A/B-Rahmen sowie C-Witness-Framing zunächst kostenlos gesetzt.
+Bei einem tatsächlich übertragenen Byte wird hier mindestens 1 WU angesetzt.
+Positiver Rest ist nur eine notwendige Größenbedingung.
+Setup	Felder	verfügbar_WU	Mindestverbrauch_WU	Rest_WU
+Setup-Untergrenze	zwei Secrets + zwei PK + zwei Signaturen + drittes Blatt	272	288	-16
+Setup-Untergrenze	zwei Secrets + zwei Signaturen + drittes Blatt + zwei Rootfelder	272	288	-16
+Setup-Untergrenze	zwei Secrets + zwei Signaturen + zwei Rootfelder	272	256	16
+Setup-Untergrenze	nur zwei offene Secrets	272	64	208
+Coinbase-Setup der Messfixture	zwei Secrets + zwei PK + zwei Signaturen + drittes Blatt	32	288	-256
+Coinbase-Setup der Messfixture	zwei Secrets + zwei Signaturen + drittes Blatt + zwei Rootfelder	32	288	-256
+Coinbase-Setup der Messfixture	zwei Secrets + zwei Signaturen + zwei Rootfelder	32	256	-224
+Coinbase-Setup der Messfixture	nur zwei offene Secrets	32	64	-32

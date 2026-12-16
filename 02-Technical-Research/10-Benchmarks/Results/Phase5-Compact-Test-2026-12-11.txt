@@ -1,0 +1,10 @@
+test_ambiguity_and_ineligible_anchors (test_phase5_kompakt.CompactArchiveTests) ... ok
+test_bound_applies_to_reconstructed_original (test_phase5_kompakt.CompactArchiveTests) ... ok
+test_roundtrip_rewrites_only_one_output_script (test_phase5_kompakt.CompactArchiveTests) ... ok
+test_same_payment_both_modes_and_independent_restore (test_phase5_kompakt.CompactArchiveTests) ... ok
+test_scope_and_full_fallback (test_phase5_kompakt.CompactArchiveTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.268s
+
+OK

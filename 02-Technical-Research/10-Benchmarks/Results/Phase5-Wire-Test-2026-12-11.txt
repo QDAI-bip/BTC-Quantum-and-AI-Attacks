@@ -1,0 +1,9 @@
+test_activation_maturity_and_time (test_solo_wire5.SoloWireTests) ... ok
+test_canonical_bytes_and_bound_signatures (test_solo_wire5.SoloWireTests) ... ok
+test_exact_restore_without_opening_or_group (test_solo_wire5.SoloWireTests) ... ok
+test_restore_needs_unspent_and_trusted_history (test_solo_wire5.SoloWireTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.498s
+
+OK
