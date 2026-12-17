@@ -41,24 +41,7 @@ The author retained these AI suggestions for discussion and explicitly leaves th
 | [24. Migration](PROPOSAL.md#24-migration) | How can existing holders move funds into protected outputs? |
 | [25. Chain reorganizations](PROPOSAL.md#25-chain-reorganizations) | How many blocks should separate the last eligible registration block from disclosure? |
 | [26. Independent implementation and verification](PROPOSAL.md#26-independent-implementation-and-verification) | Can an independent implementation reproduce the size estimates and validity decisions at every window boundary? |
+| [27. Node-Level Verification](../02-Technical-Research/Node-level-verification.md)| How can full nodes independently and deterministically verify the cryptographic relationship between U, A and C? |
 
 [General research principles](PROPOSAL.md#general-research-principles)  ·  [How to contribute](../CONTRIBUTING.md)
 
-### Node-Level Verification of Authorization Dependencies
-
-How can Bitcoin full nodes independently and deterministically
-verify the complete cryptographic relationship between the
-protected UTXO (U), the authorization anchor (A), and the
-spending transaction (C)?
-
-In particular, how can nodes verify the original secret
-commitment, the existence and content of the authorization
-anchor, the applicable block-height conditions, and the
-secrets disclosed in C while minimizing changes to existing
-consensus rules and validation infrastructure?
-
-Which existing Bitcoin mechanisms can be reused, and which
-additional capabilities would be required at the node level?
-
-See [Node-level-verification](../02-Technical-Research/Node-level-verification.md)
-for further discussion and potential implementation approaches.
