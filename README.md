@@ -18,8 +18,9 @@ Once the sender has anchored the hash of the eligible secret and the information
  
 An AI- or Quantum-attacker may forge a signature — but that alone should not enable the theft of the protected bitcoin.
  
-•            If Transaction A is compromised, Transaction C is never disclosed by the wallet.
-•            If Transaction A is correctly anchored and the authorization window securely closed, compromising the signing key should no longer enable the redirection of funds. And the disclosed secret is no longer valid for the block height at that time. And since the second factor is linked to the receiver, an attacker cannot make use of the anchored authorisation hash.
+If Transaction A is compromised, Transaction C is never disclosed by the wallet.
+
+If Transaction A is correctly anchored and the authorization window securely closed, compromising the signing key should no longer enable the redirection of funds. And the disclosed secret is no longer valid for the block height at that time. And since the second factor is linked to the receiver, an attacker cannot make use of the anchored authorisation hash.
  
 Therefore, both stages are linked by the precommitted, block-height-dependent secret.
  
