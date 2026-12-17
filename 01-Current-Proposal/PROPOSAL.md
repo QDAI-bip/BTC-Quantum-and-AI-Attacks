@@ -34,6 +34,8 @@ That would also lead to the somewhat ironic circumstance that Bitcoin itself bri
 
 As a side note, I am leaving out the possibility of a reorganization in the example below. How long the wallet should wait before disclosing the secret one of the open questions. Also because, one, we are, as is, living with such threat, two, that is another vector than the one we need to harden against now, and three, if Re-org Attacks really become a viable thing, then we have much, much bigger problems than trying to defend against forged signatures.
 
+However, a gap of several blocks between the closing of the authorization window and transaction C is needed to reduce this risk. The wallet should disclose the secret only after a fixed number K of further blocks has been built on top of the last block of the window, and nodes should accept transaction C only from that height onwards. Without such a gap, a reorganization of a single block after the disclosure could reopen the window and allow an attacker who can forge signatures to record a competing authorization. With a gap of K blocks, he would have to replace at least K + 1 blocks, which quickly becomes much harder.<img width="454" height="169" alt="image" src="https://github.com/user-attachments/assets/0f8b1f6a-c26f-413b-a8b4-d804c4dfc54e" />
+
 I would like to share the following concept as a starting point for discussion, not as a finished solution.
 
 ## 2. The Basic Idea – in a Nutshell
