@@ -51,6 +51,18 @@ Both conditions would have to be enforced by Bitcoin’s consensus rules.
 
 The second authorization factor would be inherent to Bitcoin itself, without requiring an external authentication service or a trusted third party, thus relying on the closed ecosystem of Bitcoin, wherein lies the beauty of Bitcoin.
 
+Optional Use of the Additional Authorization Mechanism
+ 
+The proposed mechanism is not intended to be mandatory for all Bitcoin transactions.
+ 
+Wallet software supporting the proposed standard could generate the necessary UTXO secrets by default while allowing users to choose whether individual UTXOs are protected by the additional authorization mechanism.
+ 
+For example, a user may wish to protect long-term savings while keeping smaller amounts of bitcoin available for everyday payments, such as buying a coffee, without the additional transaction costs or waiting periods.
+ 
+Bitcoin's consensus rules would reflect this distinction. If a UTXO is designated as protected, the additional authorization must be verified. Otherwise, the ordinary spending rules apply.
+ 
+In other words, the adoption of the second factor should be optional, but its enforcement, once chosen for a UTXO, must not be.
+
 ## 3. Alice, Bob and Malfoy
 
 Imagine Alice uses bitcoin as her savings account but is afraid of Malfoy, who claims to have developed a magic spell that reveals private keys from public ones.
@@ -128,6 +140,12 @@ The commitment remains unchanged throughout the lifetime of the UTXO. The destin
 The secrets must remain independent of the security of the conventional signing key. Compromising that signing key must not automatically reveal the additional authorization secrets. This is essential.
 
 The secrets could be derived from a seed, but it should be a different seed from the one the wallet uses for addresses.
+
+Wallet software should allow users to choose between protected and conventional UTXOs, with protection preferably enabled by default.
+ 
+This choice must be established when the UTXO is created and must be binding under Bitcoin‚Äôs consensus rules. A protected UTXO must not be spendable through the conventional signature alone on its regular spending path.
+ 
+An unprotected UTXO, by contrast, remains subject to the ordinary spending rules without requiring an additional authorization.
 
 ### 4.2 Why Blockchain-Enforced Timing Matters
 
