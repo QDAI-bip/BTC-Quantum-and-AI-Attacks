@@ -1,5 +1,7 @@
 # BIP Q-Day
 
+![Bitcoin defends itself from within. Under BIP Q-Day, nodes would check a signed payment against an earlier commitment on Bitcoin's own blockchain.](BIP-Q-Day-Overview.png)
+
 ### BIP Q-Day - How It Works
 
 BIP Q-Day proposes an optional second layer of authorization for Bitcoin. Its goal is to protect funds even if future advances in quantum computing or AI-assisted cryptanalysis using conventional computers make it possible to recover private signing keys.
