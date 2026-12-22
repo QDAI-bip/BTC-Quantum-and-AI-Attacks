@@ -1,10 +1,30 @@
-# Open questions
+# Open research questions
+
+## Next research priorities
+
+- **Privacy and on-chain data efficiency.** Can the authorization commitment be reduced to a standard 32-byte hash, so it is less distinguishable from ordinary OP_RETURN timestamping entries while preserving the security requirements of UR1-R1 and acceptable node validation costs?
+- **Payment flexibility.** Can a user register a new authorization, Transaction A1, for a different recipient and have the final payment, Transaction C, reference A1 without waiting approximately 100 days for the original authorization to expire? Which wallet approval and authorization conditions must hold to preserve the existing protection?
+
+These questions follow publication of the tested UR1-R1 reference implementation. Any resulting changes will be documented, tested and published separately. A private Signet deployment for broader network testing is planned for a subsequent phase. [Project priorities](../README.md#next-research-priorities)
+
+## Other open questions for UR1-R1
+
+- **Independent cryptographic security assessment.** Review the assumptions behind payment binding, secret disclosure and the availability of authenticated history.
+- **Archive availability.** Determine how often a node lacks sufficient information about peers with the required history and what limits apply to retrieval and relay.
+- **Resource use.** Measure disk reads and lock contention during reorg-driven mempool checks under representative conditions. UR1-06 remains open. UR1-07, reuse of tagged-hash prefixes, remains a deferred efficiency item.
+- **Recovery beyond the reserve calendar.** Specify the proposed post-quantum recovery path and determine its additional regular transaction weight.
+- **Deployment and compatibility.** Review activation, mixed-node behavior and migration before considering any production deployment.
+- **Evidence coverage.** The eight regular R1 groups have passed. The full predecessor P2 matrix, including specialized daemon runs, remains evidence for P2.
+
+The Section 7 verdict rule and the N3 local mempool behavior are settled for this reference profile.
+
+## Historical discussion questions · v0.1
 
 [Proposal v0.1](PROPOSAL.md)  ·  [Full discussion](PROPOSAL.md#8-boy-cries-wolf-and-wolf-cries-help)  ·  [Invitation to collaborate](PROPOSAL.md#9-concluding-remarks-and-invitation-to-collaborate)
 
 Each topic links to the corresponding section in the paper.
 
-## Questions 1–15
+### Questions 1–15
 
 | Topic | Question |
 | --- | --- |
@@ -24,7 +44,7 @@ Each topic links to the corresponding section in the paper.
 | [14. Future attack capabilities](PROPOSAL.md#14-future-attack-capabilities) | Should we already prepare for a scenario in which quantum computers or AI-assisted attacks become so fast and inexpensive that reliably recording the payment authorization (“Tx A”) within a block interval becomes impractical? |
 | [15. Quantum-resistant fallback](PROPOSAL.md#15-quantum-resistant-fallback) | Could we implement an optional quantum-resistant signature path from the outset, allowing the owner to spend the protected UTXO directly if the historical authorization mechanism becomes unreliable? |
 
-## Additional questions 16–26
+### Additional questions 16–26
 
 The author retained these AI suggestions for discussion and explicitly leaves their relevance open for review.
 
@@ -41,7 +61,5 @@ The author retained these AI suggestions for discussion and explicitly leaves th
 | [24. Migration](PROPOSAL.md#24-migration) | How can existing holders move funds into protected outputs? |
 | [25. Chain reorganizations](PROPOSAL.md#25-chain-reorganizations) | How many blocks should separate the last eligible registration block from disclosure? |
 | [26. Independent implementation and verification](PROPOSAL.md#26-independent-implementation-and-verification) | Can an independent implementation reproduce the size estimates and validity decisions at every window boundary? |
-| [27. Node-Level Verification](../02-Technical-Research/Node-level-verification.md)| How can full nodes independently and deterministically verify the cryptographic relationship between U, A and C? |
 
 [General research principles](PROPOSAL.md#general-research-principles)  ·  [How to contribute](../CONTRIBUTING.md)
-

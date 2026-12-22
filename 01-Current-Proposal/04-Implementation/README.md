@@ -1,19 +1,7 @@
-# Implementation
+# Reference implementation
 
-[Proposal v0.1](../PROPOSAL.md)  ·  [Current proposal](../README.md)
+**UR1-R1** is the K1/AUTH-M regtest prototype on Bitcoin Core v32.1, upstream commit `f0de87f040621468b956f01f526a43a010310501`. The source patch and supporting files reconstruct the reviewed P2 and Section 7 implementation with the UR1 corrections.
 
-Which checks belong to the wallet, and which require a consensus rule?
+[Reproduction guide](../../02-Technical-Research/UR1-R1/REPRODUCE.md) · [Version manifest](../../02-Technical-Research/UR1-R1/VERSION.md) · [Test evidence](../../02-Technical-Research/UR1-R1/evidence/README.md)
 
-## In the paper
-
-- [4.4 Confirmation and Verification by the Wallet](../PROPOSAL.md#44-confirmation-and-verification-by-the-wallet)
-- [4.5 Deferred Verification — Verify Only When Necessary](../PROPOSAL.md#45-deferred-verification--verify-only-when-necessary)
-- [7. Historical verification](../PROPOSAL.md#7-historical-verification)
-- [11. Bitcoin integration](../PROPOSAL.md#11-bitcoin-integration)
-- [26. Independent implementation and verification](../PROPOSAL.md#26-independent-implementation-and-verification)
-
-## Related research and earlier drafts
-
-- [Native Mechanisms](../../02-Technical-Research/06-Consensus-and-Validation/Native-Mechanisms-2026-12-12.md)
-- [Implementation Feasibility](../../02-Technical-Research/06-Consensus-and-Validation/Implementation-Feasibility-2026-12-12.md)
-- [Prototype Plan](../../02-Technical-Research/06-Consensus-and-Validation/Prototype-Plan-2026-12-12.md)
+The earlier 1,440-block implementation, P2 closure run and original Section 7 runs are historical evidence for their respective revisions.

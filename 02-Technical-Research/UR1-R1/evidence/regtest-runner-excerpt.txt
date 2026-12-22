@@ -1,0 +1,11 @@
+Selected lines from the UR1-R1 macOS test runner log.
+
+1/8 - feature_k1_p2_order.py passed, Duration: 4 s
+2/8 - feature_k1_p2_snapshot.py passed, Duration: 8 s
+3/8 - feature_k1_p2_peer.py passed, Duration: 7 s
+4/8 - feature_k1_template_history.py passed, Duration: 8 s
+5/8 - feature_k1_history_fetch.py passed, Duration: 7 s
+6/8 - feature_k1_profile_compat.py passed, Duration: 8 s
+7/8 - feature_k1_pruning.py passed, Duration: 120 s
+8/8 - feature_k1_p2_child.py passed, Duration: 4 s
+Runtime: 169 s

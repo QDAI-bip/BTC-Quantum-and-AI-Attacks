@@ -1,18 +1,9 @@
 # Current proposal
 
-## [Read the full paper · v0.1](PROPOSAL.md)
+The current implementation reference is UR1-R1, the K1/AUTH-M regtest prototype from P2 and Section 7 with the first code review corrections.
 
-16 December 2026 · English discussion draft
+[How BIP Q-Day works](../README.md#bip-q-day---how-it-works) · [Next research priorities](../README.md#next-research-priorities)
 
-[Alice, Bob and Malfoy](PROPOSAL.md#3-alice-bob-and-malfoy)  ·  [26 research questions](OPEN-QUESTIONS.md)  ·  [Invitation to collaborate](PROPOSAL.md#9-concluding-remarks-and-invitation-to-collaborate)
+[Protocol](02-Protocol/README.md) · [Implementation](04-Implementation/README.md) · [Open research questions](OPEN-QUESTIONS.md)
 
-| Topic | Reading guide |
-| --- | --- |
-| [01 · Concept](01-Concept/README.md) | How would the second factor change a payment from Alice to Bob? |
-| [02 · Protocol](02-Protocol/README.md) | Read the transaction sequence in the order in which the wallet and the nodes encounter it. |
-| [03 · Security assumptions](03-Security-Assumptions/README.md) | What must remain true when the conventional signature can be forged? |
-| [04 · Implementation](04-Implementation/README.md) | Which checks belong to the wallet, and which require a consensus rule? |
-| [05 · Resource requirements](05-Resource-Requirements/README.md) | Which costs are included in each estimate? Read the size of C separately from the cost of registering the authorization. |
-| [06 · Alternative implementations](06-Alternative-Implementations/README.md) | Compare a separate transaction A with shared timestamping and the proposed fallback. |
-
-[BIP Q-Day](../README.md)  ·  [Development history](../03-Development-History/README.md)
+The [discussion draft v0.1](PROPOSAL.md) records the research starting point on 16 December 2026. Its questions and development history belong to that draft.

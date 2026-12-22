@@ -1,0 +1,10 @@
+test,status,duration(seconds)
+feature_k1_history_fetch.py,Passed,7
+feature_k1_p2_child.py,Passed,4
+feature_k1_p2_order.py,Passed,4
+feature_k1_p2_peer.py,Passed,7
+feature_k1_p2_snapshot.py,Passed,8
+feature_k1_profile_compat.py,Passed,8
+feature_k1_pruning.py,Passed,120
+feature_k1_template_history.py,Passed,8
+ALL,Passed,169

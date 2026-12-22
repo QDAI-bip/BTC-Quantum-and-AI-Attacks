@@ -34,8 +34,6 @@ That would also lead to the somewhat ironic circumstance that Bitcoin itself bri
 
 As a side note, I am leaving out the possibility of a reorganization in the example below. How long the wallet should wait before disclosing the secret one of the open questions. Also because, one, we are, as is, living with such threat, two, that is another vector than the one we need to harden against now, and three, if Re-org Attacks really become a viable thing, then we have much, much bigger problems than trying to defend against forged signatures.
 
-However, a gap of several blocks between the closing of the authorization window and transaction C is needed to reduce this risk. The wallet should disclose the secret only after a fixed number K of further blocks has been built on top of the last block of the window, and nodes should accept transaction C only from that height onwards. Without such a gap, a reorganization of a single block after the disclosure could reopen the window and allow an attacker who can forge signatures to record a competing authorization. With a gap of K blocks, he would have to replace at least K + 1 blocks, which quickly becomes much harder.
-
 I would like to share the following concept as a starting point for discussion, not as a finished solution.
 
 ## 2. The Basic Idea – in a Nutshell
@@ -50,18 +48,6 @@ The signature remains necessary. The additional condition is intended to provide
 Both conditions would have to be enforced by Bitcoin’s consensus rules.
 
 The second authorization factor would be inherent to Bitcoin itself, without requiring an external authentication service or a trusted third party, thus relying on the closed ecosystem of Bitcoin, wherein lies the beauty of Bitcoin.
-
-Optional Use of the Additional Authorization Mechanism
- 
-The proposed mechanism is not intended to be mandatory for all Bitcoin transactions.
- 
-Wallet software supporting the proposed standard could generate the necessary UTXO secrets by default while allowing users to choose whether individual UTXOs are protected by the additional authorization mechanism.
- 
-For example, a user may wish to protect long-term savings while keeping smaller amounts of bitcoin available for everyday payments, such as buying a coffee, without the additional transaction costs or waiting periods.
- 
-Bitcoin's consensus rules would reflect this distinction. If a UTXO is designated as protected, the additional authorization must be verified. Otherwise, the ordinary spending rules apply.
- 
-In other words, the adoption of the second factor should be optional, but its enforcement, once chosen for a UTXO, must not be.
 
 ## 3. Alice, Bob and Malfoy
 
@@ -140,12 +126,6 @@ The commitment remains unchanged throughout the lifetime of the UTXO. The destin
 The secrets must remain independent of the security of the conventional signing key. Compromising that signing key must not automatically reveal the additional authorization secrets. This is essential.
 
 The secrets could be derived from a seed, but it should be a different seed from the one the wallet uses for addresses.
-
-Wallet software should allow users to choose between protected and conventional UTXOs, with protection preferably enabled by default.
- 
-This choice must be established when the UTXO is created and must be binding under Bitcoin‚Äôs consensus rules. A protected UTXO must not be spendable through the conventional signature alone on its regular spending path.
- 
-An unprotected UTXO, by contrast, remains subject to the ordinary spending rules without requiring an additional authorization.
 
 ### 4.2 Why Blockchain-Enforced Timing Matters
 
